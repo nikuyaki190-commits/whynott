@@ -1,0 +1,60 @@
+repeat task.wait() until game:IsLoaded()
+
+getgenv().APL_CONFIG = {
+    -- ===== เป้าหมาย =====
+    SOULKING = true,         -- true = สุ่มหา Soul King: ฟาร์มสะสมจนถึง SOULKING_AT -> สุ่มจนเหลือ ROLL_KEEP -> วนจนได้ แล้วฟาร์มเก็บต่อ | false = ฟาร์มเก็บเพชรอย่างเดียว
+    SOULKING_AT = 1000000,    -- เพชรถึงเท่านี้ค่อยเริ่มสุ่ม (0 = สุ่มทันทีทุกครั้งที่มีเพชร)
+    MYTHIC_ROLL = true,      -- true = สุ่มเก็บมายธิค r4 จนครบ MYTHIC_COUNT แล้วฟาร์มต่อ (pity 5000 โรลการันตี 1 ตัว ~500k เพชร) | ทีมแรงแล้วไม่ต้องเปิด
+    MYTHIC_COUNT = 2,         -- อยากได้มายธิคกี่ตัว ครบแล้วหยุดสุ่ม
+    STARTER_ROLL = 50000,     -- ไอดีใหม่: สุ่มตู้ด้วยเพชรก้อนแรกรวมเท่านี้ครั้งเดียว (0 = ไม่สุ่ม)
+    ROLL_KEEP = 3000,         -- เหลือเพชรขั้นต่ำไว้เสมอ (ไว้ปลุกพลัง)
+    CODES = { "20KCCU", "SORRYRESET!", "JUSTICEFORCRYUX!", "THANKYOUCCU!", "MAINT", "40KCCU", "50KCCU", "60KCCU", "70KCCU" },
+
+    -- ===== โหมดที่เล่น =====
+    STORY = true,             -- ดัน Story ด่านใหม่ (ได้เพชรครั้งแรกเยอะสุด)
+    RAID = true,              -- Raid Gun Devil (ดรอปปืนแดง / Maw)
+    RUSH = true,              -- Boss Rush สัตว์หาง ทุก 1 ชม. (ได้ไข่สัตว์หาง)
+    RAMEN = true,             -- ทำ/กินอาหารเพิ่มเพชร
+    TAVERN = true,            -- ส่งตัวนอกทีมไปภารกิจกิลด์
+    GUILD_CLAIMS = true,      -- เช็คอินกิลด์ + เก็บ quest/milestone/หีบ
+    GUILD_BOSS = false,       -- ตีบอสกิลด์ (กิลด์ไก่ตีไม่ตาย = ไม่ได้ของ)
+    FRIENDS = false,          -- ไก่เราในเซิร์ฟเดียวกันแอดเพื่อนกันเอง (บัฟเพชร +5%/คน สูงสุด +20%) ไม่ยิงใส่คนนอก
+    FRIENDS_REJOIN = false,   -- แอดเพื่อนสำเร็จแล้ว รีจอยเข้าเซิร์ฟเดิมให้เกมนับบัฟ (เฉพาะตอนเพิ่งเข้าเซิร์ฟ, 1 ครั้ง/เซิร์ฟ, ห่างกัน 30 นาที)
+
+    -- ===== กิลด์ =====
+    GUILD = { ENABLE = true }, -- เข้ากิลด์ Hamster อัตโนมัติ (เต็มแล้วไปกิลด์ถัดไป / ไม่มีก็สร้าง)
+
+    -- ===== ทีม =====
+    TEAM_FOCUS = "dps",       -- "dps" = เน้นดาเมจ | "power" = เน้นพลังรวม
+    TEAM_COMP = { fighter = 2, tank = 1, healer = 1 },
+    TEAMUP = true,            -- ใช้คู่คอมโบ (บัพ ATK +45~70%)
+    AUTO_TEAM = true,
+    AUTO_AWAKEN = true,
+    AUTO_DUPE = true,
+    AUTO_SECRET = false,      -- false = ไม่ใช้ตัว secret / limited mythic เก็บไว้ในกระเป๋าไว้เทรด/ขาย | true = กดใช้ให้เอง (ได้ตัว หรือ +1 ดาว ใช้แล้วเทรดไม่ได้)
+    AUTO_SCROLL = true,
+
+    -- ===== ของ =====
+    AUTO_GEAR = true,
+    AUTO_SELL = { common = "S", epic = "SA", legendary = "SABC", mythic = "SABCD" },
+    KEEP_PER_TYPE = 2,
+    AUTO_PET = true,          -- ฟักไข่ + ใส่ pet ที่ดีสุด (คิดพลัง + สกิล) + รวมดาว + ขาย pet ขยะตอนช่องใกล้เต็ม
+    AUTO_CREST = true,
+
+    -- ===== ประหยัดเครื่อง =====
+    PERF = {
+        NO_3D = true,
+        LOW_GFX = true,
+        HIDE_GUI = false,     -- จอเกมดำ ประหยัด CPU (HUD ยังโชว์) | false = เห็นจอเกมปกติ
+        FPS_CAP = 10,          -- เอาเมาส์ไปชี้ / แตะ HUD แล้ว FPS ขึ้น 30 ชั่วคราวให้กดปุ่มได้
+    },
+    ANTI_AFK = true,          -- กัน AFK ทั้งของเกม (รีจอยเองตอน 18 นาที) และของ Roblox (เตะ 20 นาที)
+    CLOSE_POPUPS = true,
+    UNLOCK_PASS = true,       -- ปลดพาสฝั่งหน้าจอ (ภาพอย่างเดียว ความเร็วจริงยัง 2x)
+    HUD = true,               -- หน้าต่าง HAMSTER DIWA + ปุ่ม ตั้งค่า / ไอเท็ม / หยุดสคริปต์ | ปุ่ม APL ข้างจอ = ซ่อน/โชว์
+    STATUS = true,            -- ส่งสถานะให้ตัวรีจอย Masterp / Storm / Horst
+}
+
+
+script_key = "hamsterdiwa-H424OKzPlB6krh03iDYFKp2x"
+loadstring(game:HttpGet("https://hamsterdiwa.com/loader/AnimePixelLegends"))()
