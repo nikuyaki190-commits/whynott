@@ -8,7 +8,7 @@ getgenv().APL_CONFIG = {
     MYTHIC_COUNT = 2,         -- อยากได้มายธิคกี่ตัว ครบแล้วหยุดสุ่ม
     STARTER_ROLL = 50000,     -- ไอดีใหม่: สุ่มตู้ด้วยเพชรก้อนแรกรวมเท่านี้ครั้งเดียว (0 = ไม่สุ่ม)
     ROLL_KEEP = 3000,         -- เหลือเพชรขั้นต่ำไว้เสมอ (ไว้ปลุกพลัง)
-    CODES = { "20KCCU", "SORRYRESET!", "JUSTICEFORCRYUX!", "THANKYOUCCU!", "MAINT", "40KCCU", "50KCCU", "60KCCU", "70KCCU" },
+    CODES = { "20KCCU", "SORRYRESET!", "JUSTICEFORCRYUX!", "THANKYOUCCU!", "MAINT", "40KCCU", "50KCCU", "60KCCU", "70KCCU", "RAIDS" },
 
     -- ===== โหมดที่เล่น =====
     STORY = true,             -- ดัน Story ด่านใหม่ (ได้เพชรครั้งแรกเยอะสุด)
