@@ -2,13 +2,13 @@ repeat task.wait() until game:IsLoaded()
 
 getgenv().APL_CONFIG = {
     -- ===== เป้าหมาย =====
-    SOULKING = true,         -- true = สุ่มหา Soul King: ฟาร์มสะสมจนถึง SOULKING_AT -> สุ่มจนเหลือ ROLL_KEEP -> วนจนได้ แล้วฟาร์มเก็บต่อ | false = ฟาร์มเก็บเพชรอย่างเดียว
+    SOULKING = false,         -- true = สุ่มหา Soul King: ฟาร์มสะสมจนถึง SOULKING_AT -> สุ่มจนเหลือ ROLL_KEEP -> วนจนได้ แล้วฟาร์มเก็บต่อ | false = ฟาร์มเก็บเพชรอย่างเดียว
     SOULKING_AT = 1000000,    -- เพชรถึงเท่านี้ค่อยเริ่มสุ่ม (0 = สุ่มทันทีทุกครั้งที่มีเพชร)
-    MYTHIC_ROLL = true,      -- true = สุ่มเก็บมายธิค r4 จนครบ MYTHIC_COUNT แล้วฟาร์มต่อ (pity 5000 โรลการันตี 1 ตัว ~500k เพชร) | ทีมแรงแล้วไม่ต้องเปิด
+    MYTHIC_ROLL = false,      -- true = สุ่มเก็บมายธิค r4 จนครบ MYTHIC_COUNT แล้วฟาร์มต่อ (pity 5000 โรลการันตี 1 ตัว ~500k เพชร) | ทีมแรงแล้วไม่ต้องเปิด
     MYTHIC_COUNT = 3,         -- อยากได้มายธิคกี่ตัว ครบแล้วหยุดสุ่ม
     STARTER_ROLL = 50000,     -- ไอดีใหม่: สุ่มตู้ด้วยเพชรก้อนแรกรวมเท่านี้ครั้งเดียว (0 = ไม่สุ่ม)
     ROLL_KEEP = 3000,         -- เหลือเพชรขั้นต่ำไว้เสมอ (ไว้ปลุกพลัง)
-    CODES = { "20KCCU", "SORRYRESET!", "JUSTICEFORCRYUX!", "THANKYOUCCU!", "MAINT", "40KCCU", "50KCCU", "60KCCU", "70KCCU", "80KCCU", "90KCCU", "100KCCU", "110KCCU", "120KCCU", "RAIDS" },
+    CODES = { "20KCCU", "SORRYRESET!", "JUSTICEFORCRYUX!", "THANKYOUCCU!", "MAINT", "40KCCU", "50KCCU", "60KCCU", "70KCCU", "80KCCU", "90KCCU", "100KCCU", "150KCCU", "200KCCU", "RAIDS" },
 
     -- ===== โหมดที่เล่น =====
     STORY = true,             -- ดัน Story ด่านใหม่ (ได้เพชรครั้งแรกเยอะสุด)
