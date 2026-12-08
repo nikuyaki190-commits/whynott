@@ -8,11 +8,11 @@ getgenv().APL_CONFIG = {
     MYTHIC_COUNT = 3,         -- อยากได้มายธิคกี่ตัว ครบแล้วหยุดสุ่ม
     STARTER_ROLL = 50000,     -- ไอดีใหม่: สุ่มตู้ด้วยเพชรก้อนแรกรวมเท่านี้ครั้งเดียว (0 = ไม่สุ่ม)
     ROLL_KEEP = 5000,         -- เหลือเพชรขั้นต่ำไว้เสมอ (ไว้ปลุกพลัง)
-    CODES = { "20KCCU", "SORRYRESET!", "JUSTICEFORCRYUX!", "THANKYOUCCU!", "MAINT", "40KCCU", "50KCCU", "60KCCU", "70KCCU", "80KCCU", "90KCCU", "100KCCU", "150KCCU", "200KCCU", "310k", "400K", "500K", "RAIDS" },
+    CODES = { "50KCCU", "60KCCU", "70KCCU", "80KCCU", "90KCCU", "100KCCU", "150KCCU", "200KCCU", "310k", "400K", "500K", "RAIDS" },
 301
     -- ===== โหมดที่เล่น =====
     STORY = true,             -- ดัน Story ด่านใหม่ (ได้เพชรครั้งแรกเยอะสุด)
-    RAID = true,              -- Raid Gun Devil (ดรอปปืนแดง / Maw)
+    RAID = false,              -- Raid Gun Devil (ดรอปปืนแดง / Maw)
     RUSH = true,              -- Boss Rush สัตว์หาง ทุก 1 ชม. (ได้ไข่สัตว์หาง)
     RAMEN = true,             -- ทำ/กินอาหารเพิ่มเพชร
     TAVERN = true,            -- ส่งตัวนอกทีมไปภารกิจกิลด์
